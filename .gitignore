@@ -1,0 +1,17 @@
+# large regenerable data (recreate with notebooks/01-03)
+*.fits
+*.npy
+
+# caches
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pkl
+
+# local Claude Code settings
+.claude/
+
+# obsolete v1 checkpoint (raw state_dict, superseded by spectra_interpolator.pt)
+/spectra_interpolator
+
+# note: spectra_interpolator.pt is intentionally tracked (~3 MB)
